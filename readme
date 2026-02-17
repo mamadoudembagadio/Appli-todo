@@ -1,0 +1,27 @@
+# Premium Todo App
+
+Application Todo moderne avec mode sombre et animations.
+
+## Fonctionnalités
+
+- Ajout avec touche Entrée
+- Suppression animée
+- Mode sombre
+- Sauvegarde localStorage
+- Compteur dynamique
+- Responsive
+
+## Technologies
+
+HTML
+CSS
+JavaScript
+
+## Déploiement
+
+GitHub Pages
+
+## Auteur
+
+Mamadou Demba Gadio
+Développeur Frontend
